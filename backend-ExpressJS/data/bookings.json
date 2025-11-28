@@ -1,0 +1,20 @@
+[
+  {
+    "id": "job-001",
+    "customerEmail": "alice@example.com",
+    "phone": "09170000001",
+    "address": "Unit 1, Main St",
+    "status": "confirmed",
+    "attachments": [
+      "file1.pdf"
+    ]
+  },
+  {
+    "id": "job-002",
+    "customerEmail": "bob@example.com",
+    "phone": "09170000002",
+    "address": "Unit 2, Main St",
+    "status": "pending",
+    "attachments": []
+  }
+]
